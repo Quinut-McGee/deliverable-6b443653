@@ -1,0 +1,21 @@
+{
+  "name": "nft-minting-scripts",
+  "version": "1.0.0",
+  "description": "TypeScript scripts for minting NFTs on NEAR Protocol",
+  "private": true,
+  "scripts": {
+    "mint": "ts-node mint.ts",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "near-api-js": "^4.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
